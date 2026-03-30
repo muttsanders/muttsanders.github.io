@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script>
+        // Extract the path after muttsanders.github.io
+        const path = window.location.pathname;
+        
+        // Remove the leading slash and split to get repo name and rest of path
+        const parts = path.split('/').filter(p => p);
+        
+        if (parts.length === 0) {
+            // Root redirect
+            window.location.href = 'https://github.com/stxrunning';
+        } else {
+            // Redirect to stxrunning with the same path
+            window.location.href = `https://stxrunning.github.io${path}`;
+        }
+    </script>
+    <title>Redirecting...</title>
+</head>
+<body>
+    <p>Redirecting...</p>
+</body>
+</html>
